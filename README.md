@@ -75,6 +75,6 @@ This project analyzes a biotech funding dataset using SQL to solve real-world bu
 
 Aspiring Data Analyst
 
-LinkedIn: (Paste your LinkedIn profile)
+LinkedIn: https://www.linkedin.com/in/kundan-kumar-04b034271/
 
 GitHub: https://github.com/kundan3092002
